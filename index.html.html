@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>El New Coyote · Camperos, patatas asadas y hamburguesas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&family=Caveat:wght@700&display=swap">
+<style>
+:root{--bg:#0b0b0b;--card:#161616;--ink:#f4efe6;--muted:#b9b2a5;--orange:#f6a91f;--red:#e8212b;--line:#3a3a3a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.5}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.hero{text-align:center;padding:56px 20px 40px}
+.pre{font-family:Caveat,cursive;font-size:clamp(34px,8vw,56px);color:var(--ink);line-height:1;margin:0;transform:rotate(-3deg)}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(76px,21vw,190px);line-height:.9;margin:0;color:var(--orange);letter-spacing:.01em}
+.logo{margin:0;line-height:0}.logo svg{width:min(440px,88vw);height:auto;overflow:visible}
+.lo-o{fill:var(--orange)}.lo-i{fill:var(--ink)}.lo-r{fill:var(--red)}.lo-k{fill:#0b0b0b}
+.tag{max-width:30ch;margin:18px auto 22px;color:var(--muted);font-size:20px}
+.hours{display:inline-block;background:var(--red);color:#fff;font-weight:700;padding:8px 18px;border-radius:6px;font-size:18px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:14px 26px;border-radius:6px;font-weight:700;text-decoration:none;background:var(--orange);color:#111}
+.btn.alt{background:transparent;border:2px solid var(--orange);color:var(--orange)}
+.btn:hover{filter:brightness(1.12)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;max-width:1000px;margin:0 auto}
+nav a{white-space:nowrap;text-decoration:none;font-weight:700;padding:6px 14px;border-radius:999px;border:1px solid var(--line)}
+nav a:hover{border-color:var(--orange);color:var(--orange)}
+section{padding:44px 0 8px}
+.cat{background:var(--card);border:2px solid var(--orange);border-radius:10px;overflow:hidden;margin-bottom:28px}
+.cat.red{border-color:var(--red)}
+.cat h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;letter-spacing:.03em;margin:0;padding:10px 20px;background:var(--orange);color:#111}
+.cat.red h2{background:var(--red);color:#fff}
+.cat .note{margin:0;padding:12px 20px 0;color:var(--muted);font-size:15px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 36px;padding:8px 20px 14px}
+.it{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.it b{display:block;font-size:18px}
+.it small{display:block;color:var(--muted);font-size:14.5px;line-height:1.35}
+.it em{font-style:normal;font-weight:700;color:var(--orange);white-space:nowrap}
+.menu-note{margin:0 20px 18px;padding:10px 14px;border:1px solid var(--orange);border-radius:6px;text-align:center;font-weight:600;font-size:15px}
+.two{display:flex;gap:18px;text-align:right;font-style:normal}
+.two span{font-size:13px;color:var(--muted);font-weight:600;line-height:1.2}
+.two strong{display:block;color:var(--orange);font-size:18px;font-weight:700}
+.contact{text-align:center;padding:56px 20px 40px}
+.contact h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,8vw,60px);margin:0 0 10px;color:var(--orange)}
+.contact p{color:var(--muted);margin:0 auto 6px;max-width:44ch}
+.social{text-align:center;padding:48px 20px 56px;border-top:1px solid var(--line)}
+.social h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(32px,7vw,48px);margin:0 0 8px;color:var(--orange)}
+.social p{color:var(--muted);margin:0 0 20px}
+.social .btn{display:inline-flex;align-items:center;gap:10px}
+.social svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+footer{text-align:center;padding:24px 20px 36px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:no-preference){.pre{animation:pop .7s ease-out both}@keyframes pop{from{opacity:0;transform:rotate(-3deg) translateY(-14px)}to{opacity:1;transform:rotate(-3deg)}}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1 class="logo"><svg viewBox="0 0 420 372" role="img" aria-label="El New Coyote">
+    <g transform="translate(120,2) scale(.9)">
+      <polygon class="lo-o" points="55,8 85,55 100,48 115,55 145,8 165,85 175,105 118,150 100,165 82,150 25,105 35,85"/>
+      <polygon class="lo-k" points="58,28 76,56 52,62"/><polygon class="lo-k" points="142,28 124,56 148,62"/>
+      <polygon class="lo-k" points="58,90 88,98 64,106"/><polygon class="lo-k" points="142,90 112,98 136,106"/>
+      <polygon class="lo-r" points="70,95 82,98 72,101"/><polygon class="lo-r" points="130,95 118,98 128,101"/>
+      <polygon class="lo-k" points="90,143 110,143 100,157"/>
+    </g>
+    <text class="lo-i" x="32" y="214" transform="rotate(-4 32 214)" font-family="Caveat,cursive" font-size="52" font-weight="700">el New</text>
+    <text class="lo-o" x="210" y="306" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="100" textLength="392" lengthAdjust="spacingAndGlyphs">COYOTE</text>
+    <rect class="lo-r" x="14" y="326" width="392" height="5"/>
+    <text class="lo-i" x="210" y="354" text-anchor="middle" font-family="Barlow,sans-serif" font-size="14" font-weight="700" letter-spacing="3">CAMPEROS · PATATAS · BURGERS</text>
+  </svg></h1>
+  <p class="tag">Camperos XL, patatas asadas, baguettes y hamburguesas.</p>
+  <span class="hours">Abierto de 19:00 a 00:00 · Lunes descansamos</span>
+  <div class="btns">
+    <a class="btn" target="_blank" rel="noopener noreferrer" href="tel:+34722566692">Reservar: 722 566 692</a>
+    <a class="btn alt" href="#carta">Ver la carta</a>
+  </div>
+</header>
+
+<nav aria-label="Categorías de la carta"><div class="in">
+  <a href="#camperos">Camperos</a><a href="#patatas">Patatas asadas</a><a href="#baguettes">Baguettes</a><a href="#hamburguesas">Hamburguesas</a><a href="#otros">Infantil y extras</a><a href="#bebidas">Bebidas</a>
+</div></nav>
+
+<main class="wrap" id="carta">
+
+<section id="camperos"><div class="cat">
+  <h2>Camperos XL</h2>
+  <div class="list">
+    <div class="it"><div><b>Campero de Pollo</b><small>Filetes de pollo, mahonesa, lechuga, tomate, cebolla y queso</small></div><em>8,50 €</em></div>
+    <div class="it"><div><b>Campero Serranito</b><small>Pollo o lomo, salsa alioli, jamón serrano y pimiento asado</small></div><em>8,50 €</em></div>
+    <div class="it"><div><b>Campero Kebap</b><small>Carne de kebab, salsa yogur, lechuga, tomate y cebolla</small></div><em>9,00 €</em></div>
+    <div class="it"><div><b>Campero César</b><small>Filete de pollo, salsa César, queso, lechuga y cebolla</small></div><em>8,50 €</em></div>
+    <div class="it"><div><b>Campero de Lomo</b><small>Filetes de lomo, mahonesa, lechuga, tomate, cebolla y queso</small></div><em>8,00 €</em></div>
+  </div>
+  <p class="menu-note">Todos los camperos se pueden hacer menú por solo 2,50 € más</p>
+</div></section>
+
+<section id="patatas"><div class="cat">
+  <h2>Patatas asadas</h2>
+  <p class="note">Todas nuestras patatas se cocinan a fuego lento con sal y pimentón.</p>
+  <div class="list">
+    <div class="it"><div><b>Patata Asada Simple</b><small>Sal y pimentón</small></div><em>4,50 €</em></div>
+    <div class="it"><div><b>Patata Asada Mixta</b><small>Tomate, mahonesa, queso, jamón y maíz</small></div><em>7,50 €</em></div>
+    <div class="it"><div><b>Patata Asada Marinera</b><small>Tomate, mahonesa, maíz, atún, boquitas de mar y aceitunas</small></div><em>8,00 €</em></div>
+    <div class="it"><div><b>Patata Shawarma</b><small>Salsa de yogur, queso, maíz, carne de kebab y zanahoria</small></div><em>8,50 €</em></div>
+    <div class="it"><div><b>Patata Asada Cargadita</b><small>Tomate, mahonesa, queso, jamón, maíz, atún, zanahoria y pollo</small></div><em>9,00 €</em></div>
+    <div class="it"><div><b>Patata Asada Coyote</b><small>Tomate, alioli, queso, maíz, zanahoria y pollo</small></div><em>8,50 €</em></div>
+    <div class="it"><div><b>Patata Asada César</b><small>Salsa César, queso, maíz, pollo y picatostes</small></div><em>8,50 €</em></div>
+  </div>
+  <p class="menu-note">Todas las patatas asadas se pueden hacer menú por solo 1 € más</p>
+</div></section>
+
+<section id="baguettes"><div class="cat">
+  <h2>Baguettes</h2>
+  <div class="list">
+    <div class="it"><div><b>Baguette de Pollo</b><small>Filetes de pollo, mahonesa, lechuga, tomate, cebolla y queso</small></div><em>7,50 €</em></div>
+    <div class="it"><div><b>Baguette de Bacon</b><small>Mahonesa, lechuga, tomate, cebolla y queso</small></div><em>7,00 €</em></div>
+    <div class="it"><div><b>Baguette Kebap</b><small>Carne de kebab, salsa yogur, lechuga, tomate y cebolla</small></div><em>8,00 €</em></div>
+    <div class="it"><div><b>Baguette Serranito</b><small>Pollo o lomo, salsa alioli, jamón serrano y pimiento asado</small></div><em>8,00 €</em></div>
+    <div class="it"><div><b>Baguette de Lomo</b><small>Filete de lomo, mahonesa, lechuga, tomate, cebolla y queso</small></div><em>7,50 €</em></div>
+    <div class="it"><div><b>Baguette César</b><small>Pollo, salsa César, lechuga, cebolla y queso</small></div><em>8,00 €</em></div>
+  </div>
+  <p class="menu-note">Todas las baguettes se pueden hacer menú por solo 2,50 € más</p>
+</div></section>
+
+<section id="hamburguesas"><div class="cat">
+  <h2>Hamburguesas</h2>
+  <div class="list">
+    <div>
+      <div class="it"><div><b>Hamburguesa de buey</b></div><em class="two"><span>Solo queso<strong>7,50 €</strong></span><span>Completa<strong>8,50 €</strong></span></em></div>
+      <div class="it"><div><b>Hamburguesa de pollo</b></div><em class="two"><span>Solo queso<strong>5,00 €</strong></span><span>Completa<strong>6,00 €</strong></span></em></div>
+    </div>
+    <div>
+      <div class="it"><div><b>Menú hamburguesa de buey</b><small>Incluye hamburguesa, patatas y bebida</small></div><em>11,00 €</em></div>
+      <div class="it"><div><b>Menú hamburguesa de pollo</b><small>Incluye hamburguesa, patatas y bebida</small></div><em>8,50 €</em></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="otros">
+  <div class="cat red">
+    <h2>Menú infantil</h2>
+    <div class="list"><div class="it"><div><b>Nuggets, patatas y bebida</b></div><em>7,00 €</em></div></div>
+  </div>
+  <div class="cat">
+    <h2>Extras</h2>
+    <div class="list">
+      <div class="it"><div><b>Huevo</b></div><em>1,00 €</em></div>
+      <div class="it"><div><b>Bacon</b></div><em>1,00 €</em></div>
+      <div class="it"><div><b>Queso</b></div><em>0,50 €</em></div>
+      <div class="it"><div><b>Salsas</b></div><em>0,80 €</em></div>
+    </div>
+  </div>
+</section>
+
+<section id="bebidas"><div class="cat">
+  <h2>Bebidas y refrescos</h2>
+  <div class="list">
+    <div class="it"><b>Coca-Cola</b><em>1,60 €</em></div>
+    <div class="it"><b>Coca-Cola Zero</b><em>1,60 €</em></div>
+    <div class="it"><b>Fanta Naranja</b><em>1,60 €</em></div>
+    <div class="it"><b>Fanta Limón</b><em>1,60 €</em></div>
+    <div class="it"><b>Aquarius Naranja</b><em>1,70 €</em></div>
+    <div class="it"><b>Aquarius Limón</b><em>1,70 €</em></div>
+    <div class="it"><b>Nestea Limón</b><em>1,70 €</em></div>
+    <div class="it"><b>Nestea Maracuyá</b><em>1,70 €</em></div>
+    <div class="it"><b>Agua sin gas</b><em>1,00 €</em></div>
+    <div class="it"><b>Agua con gas</b><em>1,50 €</em></div>
+    <div class="it"><b>Cerveza Cruzcampo</b><em>1,50 €</em></div>
+    <div class="it"><b>Cerveza sin alcohol</b><em>1,50 €</em></div>
+  </div>
+</div></section>
+</main>
+
+<section class="contact" id="reservas">
+  <h2>Pide o reserva tu mesa</h2>
+  <p>Abrimos todos los días de 19:00 a 00:00, menos los lunes.</p>
+  <div class="btns"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://wa.me/34722566692?text=Hola%2C%20quiero%20hacer%20un%20pedido">Pedir por WhatsApp</a><a class="btn alt" target="_blank" rel="noopener noreferrer" href="tel:+34722566692">Llamar ahora</a></div>
+</section>
+
+<section class="social" id="redes">
+  <h2>Síguenos en redes</h2>
+  <p>Mira nuestras publicaciones en Instagram.</p>
+  <a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/el_new_coyote/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@el_new_coyote</a>
+</section>
+
+<footer>© 2026 El New Coyote · Todos los derechos reservados<br><a target="_blank" rel="noopener noreferrer" href="https://wa.me/34663182460?text=Hola%2C%20vi%20la%20web%20de%20El%20New%20Coyote%20y%20me%20interesa%20una%20web%20para%20mi%20negocio" style="color:inherit;opacity:.65;text-decoration:none;font-size:12px">Web by Ricardo Marbella Studio</a></footer>
+</body>
+</html>
